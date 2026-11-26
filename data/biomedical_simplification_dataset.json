@@ -1,0 +1,146 @@
+[
+  {
+    "id": "train-cardio-01",
+    "split": "train",
+    "specialty": "Cardiology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Dapagliflozin in Heart Failure with Reduced Ejection Fraction",
+    "abstract": "BACKGROUND: Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce cardiovascular morbidity in type 2 diabetes mellitus, yet their clinical benefit in heart failure with reduced ejection fraction without diabetes remains uncertain. METHODS: In this multicenter, double-blind, placebo-controlled phase 3 trial, 4,744 patients with New York Heart Association class II–IV heart failure and an ejection fraction of 40% or less were randomly assigned to dapagliflozin (10 mg once daily) or placebo in addition to standard guideline-directed medical therapy. RESULTS: Over a median follow-up of 18.2 months, worsening heart failure or cardiovascular death occurred in 16.3% of the dapagliflozin group versus 21.2% of the placebo group (hazard ratio, 0.74; 95% CI, 0.65 to 0.85; P<0.001). Benefits were consistent regardless of glycemic status, and serious renal adverse events were uncommon. CONCLUSIONS: Dapagliflozin significantly lowered the risk of worsening heart failure or cardiovascular death among patients with weak heart pumping, with or without diabetes.",
+    "referenceSummary": "Dapagliflozin lowered the risk of worsening heart failure or heart death by about one-quarter in people with weak heart pumping. Over 18 months in 4,744 people, events happened in 16.3% on dapagliflozin versus 21.2% on a dummy pill. It worked with or without type 2 diabetes, and serious kidney side effects were rare."
+  },
+  {
+    "id": "train-oncology-02",
+    "split": "train",
+    "specialty": "Oncology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Pembrolizumab Plus Chemotherapy in Metastatic Lung Cancer",
+    "abstract": "BACKGROUND: First-line platinum-based chemotherapy offers limited survival in metastatic non-small-cell lung cancer (NSCLC) lacking targetable mutations. METHODS: In this double-blind phase 3 trial, 616 patients with untreated metastatic NSCLC were randomized 2:1 to pembrolizumab plus platinum-doublet chemotherapy or placebo plus chemotherapy. RESULTS: At median follow-up of 10.5 months, 12-month overall survival was 69.2% in the pembrolizumab combination group versus 49.4% in the placebo group (hazard ratio for death, 0.49; P<0.001). Grade 3 or 4 adverse events occurred in 67.2% and 65.8% of patients, respectively. CONCLUSIONS: Adding pembrolizumab to standard chemotherapy significantly prolonged overall survival in metastatic non-small-cell lung cancer without markedly increasing severe toxicity.",
+    "referenceSummary": "Adding pembrolizumab immune therapy to standard chemo clearly helped people with spread lung cancer live longer. After one year in 616 people, 69.2% on combined treatment were alive versus 49.4% on chemo alone. Serious side effects were similar in both groups."
+  },
+  {
+    "id": "train-neuro-03",
+    "split": "train",
+    "specialty": "Neurology",
+    "source": "PLOS Medicine · Clinical Trial",
+    "title": "Tenecteplase Versus Alteplase in Acute Ischemic Stroke",
+    "abstract": "BACKGROUND: Intravenous thrombolysis with alteplase is standard therapy for acute ischemic stroke, but tenecteplase offers greater fibrin specificity and single-bolus administration. METHODS: In a multicenter, randomized open-label phase 3 trial, 1,600 patients presenting within 4.5 hours of ischemic stroke onset received intravenous tenecteplase (0.25 mg/kg) or alteplase (0.9 mg/kg). RESULTS: Functional independence at 90 days occurred in 36.9% of tenecteplase recipients versus 34.8% of alteplase recipients (P<0.001 for noninferiority). Symptomatic intracerebral hemorrhage rates were similar at 3.4% versus 3.2%. CONCLUSIONS: Intravenous tenecteplase demonstrated noninferior functional recovery compared with alteplase in acute ischemic stroke with comparable bleeding safety.",
+    "referenceSummary": "A single IV dose of tenecteplase worked just as well as standard alteplase for treating sudden clot-caused stroke within 4.5 hours. Among 1,600 people, 36.9% recovered daily independence with tenecteplase versus 34.8% with alteplase. Brain bleeding side effects were nearly the same in both groups."
+  },
+  {
+    "id": "train-immuno-04",
+    "split": "train",
+    "specialty": "Immunology",
+    "source": "PLOS Medicine · Clinical Trial",
+    "title": "Dupilumab in Moderate-to-Severe Atopic Dermatitis",
+    "abstract": "BACKGROUND: Atopic dermatitis is driven by type 2 cutaneous inflammation causing intractable pruritus and impaired quality of life. METHODS: In two double-blind, placebo-controlled phase 3 trials, 1,379 adults with moderate-to-severe atopic dermatitis were randomized to subcutaneous dupilumab (300 mg biweekly) or placebo for 16 weeks. RESULTS: Clear or almost clear skin was achieved in 38% of dupilumab-treated patients versus 10% receiving placebo (P<0.001), alongside rapid pruritus reduction. Injection-site reactions and mild conjunctivitis occurred more frequently with dupilumab. CONCLUSIONS: Dupilumab significantly improved skin clearance and itch symptoms in adults with moderate-to-severe eczema with an acceptable safety profile.",
+    "referenceSummary": "Dupilumab under-the-skin shots clearly cleared skin and eased severe itching in adults with moderate-to-severe eczema. Across 1,379 people over 16 weeks, 38% achieved clear or nearly clear skin versus 10% on a dummy shot. Mild eye irritation and shot-site reactions were more common with dupilumab."
+  },
+  {
+    "id": "train-endo-05",
+    "split": "train",
+    "specialty": "Endocrinology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Semaglutide Once Weekly in Adults with Obesity",
+    "abstract": "BACKGROUND: Pharmacological interventions achieving sustained weight reduction in obesity without diabetes remain limited. METHODS: In a double-blind phase 3 trial, 1,961 adults with body-mass index of 30 or greater were randomized 2:1 to once-weekly subcutaneous semaglutide (2.4 mg) or placebo for 68 weeks alongside lifestyle counseling. RESULTS: Mean body weight decreased by 14.9% in the semaglutide arm compared with 2.4% in the placebo arm (difference, -12.4 percentage points; P<0.001). Transient mild-to-moderate nausea and diarrhea were the most frequent gastrointestinal adverse events. CONCLUSIONS: Weekly semaglutide plus lifestyle support produced substantial and sustained weight loss in adults with obesity.",
+    "referenceSummary": "A weekly under-the-skin shot of semaglutide led to major weight loss in adults with obesity when paired with healthy lifestyle coaching. Over 68 weeks in 1,961 people, average body weight dropped 14.9% with semaglutide versus 2.4% with a dummy shot. Short-lived mild nausea and diarrhea were the most common side effects."
+  },
+  {
+    "id": "train-pulm-06",
+    "split": "train",
+    "specialty": "Pulmonology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Triple-Combination CFTR Modulator Therapy in Cystic Fibrosis",
+    "abstract": "BACKGROUND: Cystic fibrosis (CF) is a genetic disorder causing thick airway mucus and progressive pulmonary decline. METHODS: In a multicenter, double-blind, placebo-controlled phase 3 trial, 403 patients with CF aged 12 years or older received oral elexacaftor-tezacaftor-ivacaftor or placebo for 24 weeks. RESULTS: Lung function improved by 14.3 percentage points versus placebo (P<0.001), and pulmonary exacerbations fell by 63%. Most adverse events were mild or moderate, including headache and rash. CONCLUSIONS: Triple modulator therapy significantly improved lung function and sharply reduced respiratory flare-ups in patients with cystic fibrosis.",
+    "referenceSummary": "A three-drug daily pill clearly improved breathing and cut lung flare-ups by 63% in people with cystic fibrosis. In 403 people aged 12 and older over 24 weeks, lung function rose 14.3 points compared to a dummy pill. Most side effects, like headache and rash, were mild to moderate."
+  },
+  {
+    "id": "train-infect-07",
+    "split": "train",
+    "specialty": "Infectious Disease",
+    "source": "PLOS Medicine · Clinical Trial",
+    "title": "Nirmatrelvir-Ritonavir in High-Risk Adults with Mild COVID-19",
+    "abstract": "BACKGROUND: Oral antiviral therapy may prevent disease progression and hospitalization in high-risk nonhospitalized adults with COVID-19. METHODS: In a double-blind phase 2–3 trial, 2,246 symptomatic unvaccinated adults with at least one risk factor for severe COVID-19 were randomized 1:1 to oral nirmatrelvir plus ritonavir or placebo every 12 hours for 5 days. RESULTS: COVID-19-related hospitalization or death by day 28 occurred in 0.77% of treated participants versus 6.31% on placebo, an 89% relative risk reduction (P<0.001). Dysgeusia and diarrhea were reported more often with active therapy. CONCLUSIONS: Early five-day oral nirmatrelvir-ritonavir substantially reduced hospitalization and mortality in high-risk adults with COVID-19.",
+    "referenceSummary": "Starting a 5-day course of oral nirmatrelvir-ritonavir pills early cut COVID-19 hospital stays or death by 89% in high-risk adults. Among 2,246 people, only 0.77% on the pills were hospitalized or died versus 6.31% on a dummy pill. Altered taste and diarrhea were more common side effects."
+  },
+  {
+    "id": "train-nephro-08",
+    "split": "train",
+    "specialty": "Nephrology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Finerenone in Chronic Kidney Disease and Type 2 Diabetes",
+    "abstract": "BACKGROUND: Patients with chronic kidney disease (CKD) and type 2 diabetes mellitus face elevated risk of kidney failure and cardiovascular morbidity. METHODS: In a double-blind, placebo-controlled phase 3 trial, 5,734 adults with CKD and type 2 diabetes were randomized to oral finerenone or placebo on top of standard renin-angiotensin blockade. RESULTS: Over a median follow-up of 2.6 years, kidney failure or sustained decline in kidney filtration occurred in 17.8% with finerenone versus 21.1% with placebo (hazard ratio, 0.82; P=0.001). Hyperkalemia-related discontinuation occurred in 2.3% versus 0.9%. CONCLUSIONS: Finerenone significantly slowed progression of chronic kidney disease and lowered cardiovascular events in patients with type 2 diabetes.",
+    "referenceSummary": "Daily finerenone pills slowed chronic kidney disease and lowered heart problems in adults with type 2 diabetes. Over 2.6 years in 5,734 people, kidney worsening happened in 17.8% on finerenone versus 21.1% on a dummy pill. Stopping treatment due to high potassium was uncommon at 2.3% versus 0.9%."
+  },
+  {
+    "id": "val-endo-09",
+    "split": "validation",
+    "specialty": "Endocrinology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Tirzepatide Versus Semaglutide in Type 2 Diabetes Mellitus",
+    "abstract": "BACKGROUND: Dual glucose-dependent insulinotropic polypeptide and GLP-1 receptor agonism may provide superior glycemic control in type 2 diabetes mellitus. METHODS: In an open-label phase 3 trial, 1,879 adults with type 2 diabetes inadequately controlled on metformin were randomized to once-weekly subcutaneous tirzepatide (5 mg, 10 mg, or 15 mg) or semaglutide (1 mg) for 40 weeks. RESULTS: Glycated hemoglobin decreased by 2.30 percentage points with 15 mg tirzepatide versus 1.86 percentage points with semaglutide (P<0.001), alongside greater weight reduction of 11.2 kg versus 5.7 kg. Mild-to-moderate nausea and diarrhea were the predominant adverse events. CONCLUSIONS: Tirzepatide demonstrated superior blood sugar lowering and body weight reduction compared with semaglutide in adults with type 2 diabetes.",
+    "referenceSummary": "Weekly tirzepatide shots lowered blood sugar and body weight more than semaglutide in adults with type 2 diabetes. Across 1,879 people over 40 weeks, high-dose tirzepatide cut average blood sugar by 2.30 points and weight by 11.2 kg versus 1.86 points and 5.7 kg with semaglutide. Mild nausea and diarrhea were the main side effects."
+  },
+  {
+    "id": "val-pulm-10",
+    "split": "validation",
+    "specialty": "Pulmonology",
+    "source": "PLOS Medicine · Clinical Trial",
+    "title": "Tezepelumab in Severe Uncontrolled Asthma",
+    "abstract": "BACKGROUND: Severe uncontrolled asthma causes recurrent exacerbations, dyspnea, and frequent hospitalizations despite inhaled corticosteroids. METHODS: In a multicenter, double-blind, placebo-controlled phase 3 trial, 1,061 patients aged 12 to 80 years with severe asthma were randomized 1:1 to subcutaneous tezepelumab (210 mg every 4 weeks) or placebo for 52 weeks. RESULTS: Annualized asthma exacerbation rates were 0.93 with tezepelumab versus 2.10 with placebo, a 56% reduction (P<0.001), with fewer emergency visits and hospitalizations. Adverse event frequencies were balanced between groups. CONCLUSIONS: Tezepelumab significantly lowered asthma attacks and improved lung function in patients with severe uncontrolled asthma regardless of eosinophil counts.",
+    "referenceSummary": "Monthly tezepelumab shots cut severe asthma attacks by 56% and lowered emergency hospital visits over one year. In 1,061 people aged 12 to 80, yearly attacks fell to 0.93 with tezepelumab versus 2.10 with a dummy shot. Overall side effects were similar in both groups."
+  },
+  {
+    "id": "val-infect-11",
+    "split": "validation",
+    "specialty": "Infectious Disease",
+    "source": "PLOS Medicine · Clinical Trial",
+    "title": "Dolutegravir-Based Regimen in HIV-1 Infection",
+    "abstract": "BACKGROUND: Integrase strand-transfer inhibitors provide high resistance barriers for antiretroviral therapy in HIV-1 infection. METHODS: In a double-blind phase 3 trial, 1,053 treatment-naive adults with HIV-1 were randomized to oral dolutegravir plus tenofovir-emtricitabine or efavirenz-based standard therapy for 96 weeks. RESULTS: Viral suppression below 50 copies per milliliter was achieved in 88% of dolutegravir recipients versus 81% of control participants (P=0.003). Neuropsychiatric adverse events and insomnia were less frequent with dolutegravir. CONCLUSIONS: Dolutegravir achieved superior viral suppression and better tolerability than efavirenz-based therapy in adults initiating HIV treatment.",
+    "referenceSummary": "Daily dolutegravir pills controlled HIV levels better and caused fewer sleep or mood side effects than older standard treatment. Across 1,053 adults over 96 weeks, 88% on dolutegravir reached undetectable virus levels versus 81% on standard pills."
+  },
+  {
+    "id": "val-nephro-12",
+    "split": "validation",
+    "specialty": "Nephrology",
+    "source": "PubMed · Clinical Trial",
+    "title": "Empagliflozin in Patients with Chronic Kidney Disease",
+    "abstract": "BACKGROUND: Chronic kidney disease (CKD) carries substantial risk of progression to dialysis and cardiovascular mortality. METHODS: In a multicenter, double-blind, placebo-controlled trial, 6,609 adults with CKD were randomly assigned to empagliflozin (10 mg daily) or placebo. RESULTS: Over a median follow-up of 2.0 years, progression of kidney disease or death from cardiovascular causes occurred in 13.1% of the empagliflozin group versus 16.9% of the placebo group (hazard ratio, 0.72; P<0.001). Rates of hospitalization from any cause were 14% lower with empagliflozin, and serious adverse events were similar between arms. CONCLUSIONS: Empagliflozin significantly reduced kidney disease progression and cardiovascular death across a broad population with chronic kidney disease.",
+    "referenceSummary": "Daily empagliflozin pills lowered the risk of worsening chronic kidney disease or heart death by 28% in adults with kidney problems. Over two years in 6,609 people, events happened in 13.1% on empagliflozin versus 16.9% on a dummy pill, with 14% fewer hospital stays and similar serious side effects."
+  },
+  {
+    "id": "pubmed-cardio",
+    "split": "test",
+    "specialty": "Cardiology",
+    "source": "PubMed · PMID 34449189",
+    "title": "Empagliflozin in Heart Failure with Preserved Ejection Fraction",
+    "abstract": "BACKGROUND: Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of hospitalization for heart failure in patients with reduced ejection fraction, but their therapeutic efficacy in patients with heart failure and a preserved ejection fraction remains incompletely characterized. METHODS: In this multicenter, double-blind, placebo-controlled phase 3 trial, we randomly assigned 5,988 patients with New York Heart Association class II–IV heart failure and an ejection fraction of more than 40% to receive empagliflozin (10 mg once daily) or placebo in addition to standard guideline-directed medical therapy. The primary composite outcome was cardiovascular death or hospitalization for heart failure. RESULTS: Over a median follow-up of 26.2 months, a primary outcome event occurred in 415 of 2,997 patients (13.8%) in the empagliflozin group and in 511 of 2,991 patients (17.1%) in the placebo group (hazard ratio, 0.79; 95% confidence interval [CI], 0.69 to 0.90; P<0.001). This benefit was principally driven by a 29% reduction in hospitalizations for heart failure and was consistent across subgroups with or without type 2 diabetes mellitus. Uncomplicated genital and urinary tract infections and hypotension were reported more frequently with empagliflozin. CONCLUSIONS: Empagliflozin significantly reduced the combined risk of cardiovascular death or hospitalization for heart failure in patients with heart failure and preserved ejection fraction, regardless of glycemic status.",
+    "referenceSummary": "Empagliflozin clearly lowered the risk of heart death or hospital stays in people with heart failure and normal heart pumping. In 5,988 people followed for about 26 months, this benefit was driven by a 29% drop in hospital stays and worked with or without type 2 diabetes. Mild urinary infections and low blood pressure were more common with empagliflozin."
+  },
+  {
+    "id": "pubmed-oncology",
+    "split": "test",
+    "specialty": "Oncology",
+    "source": "PubMed · PMID 35403841",
+    "title": "Neoadjuvant Nivolumab Plus Chemotherapy in Resectable Lung Cancer",
+    "abstract": "BACKGROUND: Systemic platinum-based chemotherapy administered prior to surgical resection yields only modest improvements in long-term survival among patients with resectable non-small-cell lung cancer (NSCLC). Immune checkpoint inhibition targeting programmed death-1 (PD-1) may potentiate antitumor T-cell immunity prior to tumor excision. METHODS: In an open-label, randomized phase 3 trial, 358 patients with stage IB to IIIA resectable NSCLC were assigned to receive three cycles of neoadjuvant nivolumab plus platinum-doublet chemotherapy or chemotherapy alone, followed by definitive surgical resection. Coprimary endpoints were event-free survival and pathological complete response (0% residual viable tumor cells in resected lung and lymph nodes), evaluated by blinded independent review. RESULTS: Median event-free survival was 31.6 months with nivolumab plus chemotherapy versus 20.8 months with chemotherapy alone (hazard ratio for disease progression, recurrence, or death, 0.63; 97.38% CI, 0.43 to 0.91; P=0.005). A pathological complete response was achieved in 24.0% of patients receiving combination therapy compared with 2.2% receiving chemotherapy alone (odds ratio, 13.94; P<0.001). Grade 3 or 4 treatment-related adverse events occurred in 33.5% and 36.9% of patients, respectively, without delaying surgical feasibility. CONCLUSIONS: Adding neoadjuvant nivolumab to chemotherapy significantly prolonged event-free survival and substantially increased complete tumor clearance at surgery without elevating perioperative toxicity.",
+    "referenceSummary": "Adding pre-surgery nivolumab immune therapy to chemo helped people with operable lung cancer stay cancer-free longer and cleared all tumor cells more often at surgery. Among 358 people, typical cancer-free time rose to 31.6 months versus 20.8 months with chemo alone, and complete tumor removal happened in 24.0% versus 2.2%. Serious side effects were similar and did not delay surgery."
+  },
+  {
+    "id": "plos-neurology",
+    "split": "test",
+    "specialty": "Neurology",
+    "source": "PLOS Medicine · PMID 36449413",
+    "title": "Anti-Amyloid Antibody Therapy in Early Symptomatic Alzheimer Disease",
+    "abstract": "BACKGROUND: Accumulation of soluble and insoluble aggregated amyloid-beta protofibrils in cortical parenchyma represents an early pathophysiological hallmark of Alzheimer disease. We evaluated whether intravenous clearance of amyloid protofibrils slows cognitive and functional deterioration in early symptomatic disease. METHODS: In this 18-month, multicenter, double-blind phase 3 clinical trial, 1,795 participants aged 50 to 90 years with mild cognitive impairment or mild dementia due to Alzheimer disease and biomarker-confirmed cerebral amyloidosis were randomized 1:1 to receive biweekly intravenous lecanemab (10 mg/kg) or placebo. The primary endpoint was change from baseline at 18 months on the Clinical Dementia Rating–Sum of Boxes (CDR-SB; range 0 to 18, higher scores indicating greater impairment). RESULTS: Baseline mean CDR-SB score was 3.2 in both arms. At 18 months, adjusted least-squares mean change from baseline was +1.21 with lecanemab versus +1.66 with placebo (difference, -0.45 points; 95% CI, -0.67 to -0.23; P<0.001), representing a 27% slowing of cognitive decline. Amyloid-related imaging abnormalities with edema or effusions (ARIA-E) occurred in 12.6% of treated patients versus 1.7% on placebo, though most events were radiographically mild and asymptomatic. CONCLUSIONS: Lecanemab reduced cerebral amyloid burden and moderately slowed cognitive and functional decline over 18 months, but requires longitudinal MRI surveillance for cerebrovascular adverse events.",
+    "referenceSummary": "Lecanemab lowered brain amyloid buildup and slowed memory and daily-life decline by 27% over 18 months in early Alzheimer disease. In 1,795 adults, brain swelling on scans occurred in 12.6% of treated people versus 1.7% on a dummy infusion, though most cases were mild without symptoms. People still need regular MRI brain scans to watch for blood vessel side effects."
+  },
+  {
+    "id": "plos-immunology",
+    "split": "test",
+    "specialty": "Immunology",
+    "source": "PLOS Medicine · PMID 38091530",
+    "title": "mRNA Respiratory Syncytial Virus Vaccine in Older Adults",
+    "abstract": "BACKGROUND: Respiratory syncytial virus (RSV) causes substantial morbidity, lower respiratory tract disease, and hospitalization among older adults, particularly those with cardiopulmonary comorbidities. Lipid nanoparticle-encapsulated mRNA vaccines encoding stabilized prefusion F glycoprotein (mRNA-1345) may elicit durable neutralizing humoral immunity. METHODS: In an ongoing randomized, double-blind, placebo-controlled phase 2–3 trial across 22 countries, 35,541 adults aged 60 years or older were randomized 1:1 to receive a single intramuscular dose of mRNA-1345 (50 micrograms) or saline placebo. Primary efficacy endpoints were prevention of RT-PCR–confirmed RSV-associated lower respiratory tract disease with at least two symptoms or at least three symptoms over a median follow-up of 112 days. RESULTS: Vaccine efficacy against RSV lower respiratory tract disease with at least two symptoms was 83.7% (95.88% CI, 66.0 to 92.2; P<0.001), with 9 confirmed cases in the vaccine arm versus 55 in the placebo arm. Efficacy against more severe disease with three or more symptoms was 82.4% (96.36% CI, 34.8 to 95.3). Transient mild-to-moderate injection-site tenderness, fatigue, and myalgia were more frequent after vaccination (58.7% vs. 16.2%), whereas serious adverse events were balanced between groups (2.8% each). CONCLUSIONS: A single dose of mRNA-1345 demonstrated high short-term protective efficacy against RSV lower respiratory tract illness in adults aged 60 and older with an acceptable reactogenicity profile.",
+    "referenceSummary": "A single shot of the mRNA-1345 vaccine gave 83.7% protection against deep lung illness from respiratory syncytial virus in adults aged 60 and older. Across 35,541 people, there were 9 confirmed cases after the vaccine versus 55 after a dummy shot. Short-lived sore arm, tiredness, and muscle aches were common, while serious side effects were balanced at 2.8% in both groups."
+  }
+]

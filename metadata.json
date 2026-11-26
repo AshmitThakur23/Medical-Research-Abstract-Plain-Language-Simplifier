@@ -1,0 +1,8 @@
+{
+  "name": "MedPlain — Medical Research Abstract Simplifier",
+  "description": "Convert complex biomedical research abstracts into clear, patient-friendly summaries while preserving key clinical findings, with side-by-side Flesch-Kincaid readability scoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
